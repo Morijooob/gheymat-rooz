@@ -14,7 +14,23 @@
       "neshanUrl": "https://nshn.ir/?q=فروشگاه%20پرحنایی%20مشهد",
       "availability": "in_stock",
       "confidence": "source-verified",
-      "observedAt": "2026-12-19T01:48:41.554Z"
+      "observedAt": "2026-12-19T07:11:08.180Z"
+    },
+    {
+      "id": "parhana-egg-6",
+      "title": "تخم مرغ پرحنایی 6 عددی - مشهد",
+      "price": 140000,
+      "unit": "تومان / بسته",
+      "normalizedPrice": 23333.33,
+      "normalizedUnit": "تومان / عدد",
+      "sourceId": "parhana",
+      "sourceUrl": "https://www.parhana.ir/",
+      "city": "مشهد",
+      "address": "مشهد، شعب فروشگاه‌های زنجیره‌ای پرحنایی",
+      "neshanUrl": "https://nshn.ir/?q=فروشگاه%20پرحنایی%20مشهد",
+      "availability": "in_stock",
+      "confidence": "source-verified",
+      "observedAt": "2026-12-19T07:11:08.180Z"
     },
     {
       "id": "parhana-egg-9",
@@ -30,7 +46,7 @@
       "neshanUrl": "https://nshn.ir/?q=فروشگاه%20پرحنایی%20مشهد",
       "availability": "in_stock",
       "confidence": "source-verified",
-      "observedAt": "2026-12-19T01:48:41.554Z"
+      "observedAt": "2026-12-19T07:11:08.180Z"
     },
     {
       "id": "parhana-egg-15",
@@ -46,7 +62,7 @@
       "neshanUrl": "https://nshn.ir/?q=فروشگاه%20پرحنایی%20مشهد",
       "availability": "in_stock",
       "confidence": "source-verified",
-      "observedAt": "2026-12-19T01:48:41.554Z"
+      "observedAt": "2026-12-19T07:11:08.180Z"
     },
     {
       "id": "parhana-egg-20",
@@ -62,7 +78,7 @@
       "neshanUrl": "https://nshn.ir/?q=فروشگاه%20پرحنایی%20مشهد",
       "availability": "in_stock",
       "confidence": "source-verified",
-      "observedAt": "2026-12-19T01:48:41.554Z"
+      "observedAt": "2026-12-19T07:11:08.180Z"
     },
     {
       "id": "parhana-egg-30",
@@ -78,11 +94,11 @@
       "neshanUrl": "https://nshn.ir/?q=فروشگاه%20پرحنایی%20مشهد",
       "availability": "in_stock",
       "confidence": "source-verified",
-      "observedAt": "2026-12-19T01:48:41.554Z"
+      "observedAt": "2026-12-19T07:11:08.180Z"
     }
   ],
   "stores": [],
-  "updatedAt": "2026-12-19T01:48:44.174Z",
+  "updatedAt": "2026-12-19T07:11:11.426Z",
   "status": "ok",
   "note": null
 }
