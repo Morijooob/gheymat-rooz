@@ -14,14 +14,14 @@
       "neshanUrl": "https://nshn.ir/?q=فروشگاه%20پرحنایی%20مشهد",
       "availability": "in_stock",
       "confidence": "source-verified",
-      "observedAt": "2026-12-22T04:41:52.076Z"
+      "observedAt": "2026-12-22T12:18:16.295Z"
     },
     {
-      "id": "parhana-egg-6",
-      "title": "تخم مرغ پرحنایی 6 عددی - مشهد",
-      "price": 140000,
+      "id": "parhana-egg-9",
+      "title": "تخم مرغ پرحنایی 9 عددی - مشهد",
+      "price": 240000,
       "unit": "تومان / بسته",
-      "normalizedPrice": 23333.33,
+      "normalizedPrice": 26666.67,
       "normalizedUnit": "تومان / عدد",
       "sourceId": "parhana",
       "sourceUrl": "https://www.parhana.ir/",
@@ -30,11 +30,59 @@
       "neshanUrl": "https://nshn.ir/?q=فروشگاه%20پرحنایی%20مشهد",
       "availability": "in_stock",
       "confidence": "source-verified",
-      "observedAt": "2026-12-22T04:41:52.076Z"
+      "observedAt": "2026-12-22T12:18:16.295Z"
+    },
+    {
+      "id": "parhana-egg-15",
+      "title": "تخم مرغ پرحنایی 15 عددی - مشهد",
+      "price": 385000,
+      "unit": "تومان / بسته",
+      "normalizedPrice": 25666.67,
+      "normalizedUnit": "تومان / عدد",
+      "sourceId": "parhana",
+      "sourceUrl": "https://www.parhana.ir/",
+      "city": "مشهد",
+      "address": "مشهد، شعب فروشگاه‌های زنجیره‌ای پرحنایی",
+      "neshanUrl": "https://nshn.ir/?q=فروشگاه%20پرحنایی%20مشهد",
+      "availability": "in_stock",
+      "confidence": "source-verified",
+      "observedAt": "2026-12-22T12:18:16.295Z"
+    },
+    {
+      "id": "parhana-egg-20",
+      "title": "تخم مرغ پرحنایی 20 عددی - مشهد",
+      "price": 520000,
+      "unit": "تومان / بسته",
+      "normalizedPrice": 26000,
+      "normalizedUnit": "تومان / عدد",
+      "sourceId": "parhana",
+      "sourceUrl": "https://www.parhana.ir/",
+      "city": "مشهد",
+      "address": "مشهد، شعب فروشگاه‌های زنجیره‌ای پرحنایی",
+      "neshanUrl": "https://nshn.ir/?q=فروشگاه%20پرحنایی%20مشهد",
+      "availability": "in_stock",
+      "confidence": "source-verified",
+      "observedAt": "2026-12-22T12:18:16.295Z"
+    },
+    {
+      "id": "parhana-egg-30",
+      "title": "تخم مرغ پرحنایی 30 عددی - مشهد",
+      "price": 630000,
+      "unit": "تومان / بسته",
+      "normalizedPrice": 21000,
+      "normalizedUnit": "تومان / عدد",
+      "sourceId": "parhana",
+      "sourceUrl": "https://www.parhana.ir/",
+      "city": "مشهد",
+      "address": "مشهد، شعب فروشگاه‌های زنجیره‌ای پرحنایی",
+      "neshanUrl": "https://nshn.ir/?q=فروشگاه%20پرحنایی%20مشهد",
+      "availability": "in_stock",
+      "confidence": "source-verified",
+      "observedAt": "2026-12-22T12:18:16.295Z"
     }
   ],
   "stores": [],
-  "updatedAt": "2026-12-22T04:41:54.511Z",
+  "updatedAt": "2026-12-22T12:18:20.136Z",
   "status": "ok",
   "note": null
 }
