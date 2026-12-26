@@ -83,6 +83,6 @@
   ],
   "stores": [],
   "updatedAt": "2026-12-26T07:57:07.585Z",
-  "status": "ok",
-  "note": null
+  "status": "stale",
+  "note": "Live source returned no valid prices; last valid dataset was preserved."
 }
