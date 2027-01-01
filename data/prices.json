@@ -14,7 +14,7 @@
       "neshanUrl": "https://nshn.ir/?q=فروشگاه%20پرحنایی%20مشهد",
       "availability": "in_stock",
       "confidence": "source-verified",
-      "observedAt": "2027-01-01T08:53:03.382Z"
+      "observedAt": "2027-01-01T17:01:10.024Z"
     },
     {
       "id": "parhana-egg-9",
@@ -30,7 +30,7 @@
       "neshanUrl": "https://nshn.ir/?q=فروشگاه%20پرحنایی%20مشهد",
       "availability": "in_stock",
       "confidence": "source-verified",
-      "observedAt": "2027-01-01T08:53:03.382Z"
+      "observedAt": "2027-01-01T17:01:10.024Z"
     },
     {
       "id": "parhana-egg-15",
@@ -46,7 +46,7 @@
       "neshanUrl": "https://nshn.ir/?q=فروشگاه%20پرحنایی%20مشهد",
       "availability": "in_stock",
       "confidence": "source-verified",
-      "observedAt": "2027-01-01T08:53:03.382Z"
+      "observedAt": "2027-01-01T17:01:10.024Z"
     },
     {
       "id": "parhana-egg-20",
@@ -62,7 +62,7 @@
       "neshanUrl": "https://nshn.ir/?q=فروشگاه%20پرحنایی%20مشهد",
       "availability": "in_stock",
       "confidence": "source-verified",
-      "observedAt": "2027-01-01T08:53:03.382Z"
+      "observedAt": "2027-01-01T17:01:10.024Z"
     },
     {
       "id": "parhana-egg-30",
@@ -78,11 +78,11 @@
       "neshanUrl": "https://nshn.ir/?q=فروشگاه%20پرحنایی%20مشهد",
       "availability": "in_stock",
       "confidence": "source-verified",
-      "observedAt": "2027-01-01T08:53:03.382Z"
+      "observedAt": "2027-01-01T17:01:10.024Z"
     }
   ],
   "stores": [],
-  "updatedAt": "2027-01-01T08:53:08.266Z",
+  "updatedAt": "2027-01-01T17:01:13.745Z",
   "status": "ok",
   "note": null
 }
